@@ -255,6 +255,8 @@ The maths, the experiments and the discussion are written up in full:
 
 **Karim Samer** · Computer Engineering · CAIE Program · Spring 2026
 
+Submitted as Team 9 · Implementation by Karim Samer
+
 *CSE382: Introduction to Machine Learning · Major Task Project*
 
 </div>
